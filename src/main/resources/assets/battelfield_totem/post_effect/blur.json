@@ -1,0 +1,28 @@
+{
+  "targets": {
+    "swap": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "battelfield_totem:post/blur",
+      "inputs": [
+        {
+          "sampler_name": "in",
+          "target": "minecraft:main",
+          "bilinear": true
+        }
+      ],
+      "output": "minecraft:main",
+      "uniforms": {
+        "BlurConfig": [
+          {
+            "name": "radius",
+            "type": "float",
+            "value": 5.0
+          }
+        ]
+      }
+    }
+  ]
+}

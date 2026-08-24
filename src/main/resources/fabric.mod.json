@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "battelfield_totem",
+  "version": "${version}",
+  "name": "Battelfield Totem",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/battelfield_totem/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "at.woodexplosive.battelfield_totem.client.BattelfieldTotemDataGenerator"
+    ],
+    "client": [
+      "at.woodexplosive.battelfield_totem.client.BattelfieldTotemClient"
+    ],
+    "main": [
+      "at.woodexplosive.battelfield_totem.BattelfieldTotem"
+    ]
+  },
+  "mixins": [
+    "battelfield_totem.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "geckolib": "*"
+  }
+}

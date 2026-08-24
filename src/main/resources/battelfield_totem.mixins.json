@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "at.woodexplosive.battelfield_totem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "GameRenderBlurMixin",
+    "HeldItemRendererMixin",
+    "PostEffectPassAccessor",
+    "PostEffectProcessorAccessor",
+    "TotemItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

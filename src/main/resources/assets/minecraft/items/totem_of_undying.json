@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "minecraft:item/totem_of_undying",
+    "model": {
+      "type": "geckolib:geckolib"
+    }
+  }
+}
